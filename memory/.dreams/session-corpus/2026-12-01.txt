@@ -1,0 +1,1 @@
+[main/sessions/main/e69b7619-798b-4b9d-aefd-c4c2373e8c01#L13] Assistant: 已完成：创建 memory/2026-12-01.md。 回顾昨日 11-30 的结论是：这个 daily-memory cron 已经连续 12 天只生产空模板/维护日志，没有捕获任何真实内容；11-30 的文件里自己也判定过它“价值 ≈ 0，建议停掉”。 我保留了它并写入了明确建议，没有擅自删除该自动化（需你授权）。待办清单已记录在文件里，包括：修复 web_search provider 的密钥、pocketgamer 需改用 browser 抓取、补齐记忆链空档、转码乱码、重跑 11-16 的趋势报告。
